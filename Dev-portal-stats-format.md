@@ -42,11 +42,15 @@ Condition is a [quirrel](https://quirrel.io/doc/index.html) language expression.
 Stats in the condition are written as: s.stat_name. See [calculable stat example](#calculable-stats).
 ### Condition examples
 - kill/death rating calculation:  
-```"condition: s.death ? s.kills/s.death.tofloat() : 0"```  
+```
+"condition: s.death ? s.kills/s.death.tofloat() : 0"
+```  
 death and kills - stat names.
 
 - some arbitrary rating calculation:  
-```"condition: s.battles_count > 10 ? s.battles_count*s.score : 100"```  
+```
+"condition: s.battles_count > 10 ? s.battles_count*s.score : 100"
+```  
 battles_count and score - stat names.
 
 ## Stats example
