@@ -3,10 +3,10 @@ Player statistics are an important part of all modern games. Most game mechanics
 With our services, work with statics will be simple and easy.
 
 This article describes the format of stats config, also provides examples of different stats.  
-You can read about the interaction between the game and the statistics server here: [Userstat Api](wiki/Userstat-Api#userstat-api).  
+You can read about the interaction between the game and the statistics server here: [Userstat Api](https://github.com/GaijinEntertainment/GaijinNetApp/wiki/Userstat-Api#userstat-api).  
 
 ## Stats format
-To use and store statistics you need to add stats description to [stats config](wiki/Dev-portal-gui#stats-config-editing), and [deploy config](wiki/Dev-portal-gui#deploy-configs) to the stats server.  
+To use and store statistics you need to add stats description to [stats config](https://github.com/GaijinEntertainment/GaijinNetApp/wiki/Dev-portal-gui#stats-config-editing), and [deploy config](https://github.com/GaijinEntertainment/GaijinNetApp/wiki/Dev-portal-gui#deploy-configs) to the stats server.  
 **Stat description format**:
 ```js
 {
@@ -51,7 +51,7 @@ battles_count and score - stat names.
 
 ## Stats example
 ### Simple stats
-Simple stat used to store a player game statistics. Can be used to calculate other stats and unlocks [player achievements](unlocks_format.md#player-achievements).
+Simple stat used to store a player game statistics. Can be used to calculate other stats and unlocks [player achievements](https://github.com/GaijinEntertainment/GaijinNetApp/wiki/Dev-portal-unlocks-format#player-achievements).
 
 battle_level - player level in the battle, type int, can be decrease, not write to leaderboard.
 ```json
@@ -93,7 +93,7 @@ relativePlayerPlace - moving average player place, write to leaderboard.
 }
 ```
 **Moving average calculation**  
-To calculate moving average using old value of the stat(oldVal), new value of the stat(val), duration(len), and window(determine in stat config). val and len set in the request to [change stats](userstat_api.md#userstat-api).  
+To calculate moving average using old value of the stat(oldVal), new value of the stat(val), duration(len), and window(determine in stat config). val and len set in the request to [change stats](https://github.com/GaijinEntertainment/GaijinNetApp/wiki/Userstat-Api#userstat-api).  
 Formula for calculation the moving average: ```newVal = len/window < 1 ? val/window + oldVal(1- len/window): val/len```  
 **window** - determines weight of new and old value in calculating.  
 If len > window - ignoring the oldVal when calculation result.  
