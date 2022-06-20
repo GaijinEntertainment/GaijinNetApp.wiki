@@ -3,10 +3,10 @@ Player statistics are an important part of all modern games. Most game mechanics
 With our services, work with statics will be simple and easy.
 
 This article describes the format of stats config, also provides examples of different stats.  
-You can read about the interaction between the game and the statistics server here: [Userstat Api](userstat_api.md#userstat-api).  
+You can read about the interaction between the game and the statistics server here: [Userstat Api](wiki/Userstat-Api#userstat-api).  
 
 ## Stats format
-To use and store statistics you need to add stats description to [stats config](Dev-portal-gui.md#stats-config-editing), and [deploy config](Dev-portal-gui.md#deploy-configs) to the stats server.  
+To use and store statistics you need to add stats description to [stats config](wiki/Dev-portal-gui#stats-config-editing), and [deploy config](wiki/Dev-portal-gui#deploy-configs) to the stats server.  
 **Stat description format**:
 ```js
 {
